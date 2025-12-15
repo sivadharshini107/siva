@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Box</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        form {
+            width: 420px;
+        }
+
+        input[type="search"] {
+            width: 100%;
+            padding: 14px 20px;
+            font-size: 18px;
+            border-radius: 25px;
+            border: 1px solid #dcdcdc;
+            outline: none;
+            box-shadow: 0 1px 6px rgba(32,33,36,0.28);
+        }
+
+        input[type="search"]:focus {
+            border-color: #4285f4;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Form sends data to Getform -->
+    <form action="https://getform.io/f/bjjdjwvb" method="POST">
+        <input 
+            type="search" 
+            name="search_input" 
+            placeholder="Search..." 
+            required>
+    </form>
+
+</body>
+</html>
